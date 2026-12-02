@@ -31,3 +31,6 @@ footer.cp{color:var(--mute);font-size:.78em;text-align:center;margin-top:4em;bor
 .mail{word-break:break-all}
 
 .blurb{margin:0 0 2.4em;padding:1em 1.2em;border:1px solid var(--line);border-radius:8px}.blurb p{margin:.6em 0;text-indent:0}
+
+.cover{display:block;margin:1.2em auto .6em;width:min(220px,58vw);height:auto;border-radius:4px;box-shadow:0 2px 14px rgba(0,0,0,.28)}
+.card.has{display:flex!important;gap:1em;align-items:flex-start}.card.has img{flex:0 0 76px;width:76px;height:auto;border-radius:3px;box-shadow:0 1px 6px rgba(0,0,0,.25)}.card.has .tx{flex:1;min-width:0}
