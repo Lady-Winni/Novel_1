@@ -1,4 +1,4 @@
-# 溫妮 Lady Winni｜望月系列
+# 齊梓｜望月系列
 
 線上閱讀（啟用 GitHub Pages 後）：https://lady-winni.github.io/Novel_1/
 
@@ -18,4 +18,4 @@
 - 後日談二：〈出嫁〉
 - 外傳：《桐谷》｜搶到的是自己選的
 
-© 2026 溫妮 Lady Winni. CC BY-NC-ND 4.0 — 詳見 [LICENSE.md](LICENSE.md)。
+© 2026 齊梓. CC BY-NC-ND 4.0 — 詳見 [LICENSE.md](LICENSE.md)。
